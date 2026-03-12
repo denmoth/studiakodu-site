@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudiaKodu — Розробка сайтів, API та автоматизації | Ukraine</title>
+  <meta name="description" content="StudiaKodu — студія розробки ПЗ. Беремо проекти від MVP до повноцінного продукту: веб, backend, автоматизація, UI/UX. Відповідаємо швидко, ведемо прозоро.">
+  <meta name="keywords" content="розробка сайтів, веб-розробка, backend, автоматизація, UI UX, QA, software development, MVP, Україна">
+
+  <meta property="og:title" content="StudiaKodu — Розробка ПЗ від MVP до production">
+  <meta property="og:description" content="Невелика команда розробників з досвідом у web, backend і DevOps. Беремо нові проекти, відповідаємо швидко, ведемо прозоро.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://studiocode.com.ua">
+  <meta property="og:image" content="https://studiocode.com.ua/og-image.jpg">
+  <meta property="og:locale" content="uk_UA">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="StudiaKodu — Розробка ПЗ від MVP до production">
+  <meta name="twitter:description" content="Невелика команда розробників. Беремо нові проекти, відповідаємо швидко, ведемо прозоро.">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "StudiaKodu",
+    "url": "https://studiocode.com.ua",
+    "email": "hello@studiocode.com.ua",
+    "description": "Студія розробки ПЗ: веб-розробка, backend, автоматизація, UI/UX, QA, підтримка.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "UA"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="6" fill="url(#logo-grad)"/>
+            <path d="M9 10l5 6-5 6M23 10l-5 6 5 6M19 8l-6 16" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs><linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+          </svg>
+        </span>
+        Studia<span class="logo-accent">Kodu</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#services">Послуги</a>
+        <a href="#how-we-work">Процес</a>
+        <a href="#tech">Технології</a>
+        <a href="#about">Про нас</a>
+        <a href="#contacts" class="btn btn-nav">Зв'язатися</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-gradient"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-beam"></div>
+    </div>
+    <div class="container">
+      <div class="hero-layout">
+
+        <!-- Left: text -->
+        <div class="hero-content">
+          <div class="hero-badge" data-reveal>
+            <span class="hero-badge-dot"></span>
+            Беремо нові проекти
+          </div>
+          <h1 class="hero-title" data-reveal>
+            Розробляємо MVP, сервіси<br>
+            та автоматизацію — від ТЗ<br>
+            <span class="gradient-text">до деплою і підтримки</span>
+          </h1>
+          <p class="hero-subtitle" data-reveal>
+            Невелика, але досвідчена команда. Беремо проекти будь-якого масштабу,
+            відповідаємо в той же день і ведемо кожен етап прозоро.
+          </p>
+          <div class="hero-cta" data-reveal>
+            <a href="#contacts" class="btn btn-primary btn-lg">
+              <span>Обговорити проект</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#services" class="btn btn-ghost btn-lg">Що ми робимо</a>
+          </div>
+          <div class="hero-stats" data-reveal>
+            <div class="hero-stat">
+              <div class="hero-stat-row">
+                <span class="hero-stat-num" data-count="5">5</span><span class="hero-stat-suffix">+</span>
+              </div>
+              <span class="hero-stat-label">років у розробці</span>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat">
+              <div class="hero-stat-row">
+                <span class="hero-stat-num" data-count="50">50</span><span class="hero-stat-suffix">+</span>
+              </div>
+              <span class="hero-stat-label">проєктів здано</span>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat">
+              <div class="hero-stat-row">
+                <span class="hero-stat-num" data-count="20">20</span><span class="hero-stat-suffix">+</span>
+              </div>
+              <span class="hero-stat-label">постійних клієнтів</span>
+            </div>
+          </div>
+        </div><!-- /hero-content -->
+
+        <!-- Right: animated terminal -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="terminal-card" id="heroTerminal">
+            <div class="terminal-bar">
+              <div class="terminal-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="terminal-label">deploy.sh — zsh</span>
+            </div>
+            <div class="terminal-body" id="terminalOutput">
+              <div class="terminal-placeholder">
+                <span class="tl-prompt">$ </span><span class="tl-cursor-init">▋</span>
+              </div>
+            </div>
+          </div>
+          <!-- Floating tech badges -->
+          <span class="tech-pill tp-1">React 18</span>
+          <span class="tech-pill tp-2">Node.js</span>
+          <span class="tech-pill tp-3">Docker</span>
+          <span class="tech-pill tp-4">TypeScript</span>
+          <!-- Glow behind terminal -->
+          <div class="terminal-glow" aria-hidden="true"></div>
+        </div><!-- /hero-visual -->
+
+      </div><!-- /hero-layout -->
+    </div><!-- /container -->
+  </section>
+
+  <!-- How we actually work — brief strip -->
+  <section class="principles">
+    <div class="container">
+      <ul class="principles-list" data-reveal>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          Фіксована ціна або Time&amp;Material — обираєте ви
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          Відповідь на запит — в той же робочий день
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          Щотижневі демо і доступ до репозиторію
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          Код і документація залишаються вашими
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-label">Що ми робимо</span>
+        <h2 class="section-title">Послуги</h2>
+        <p class="section-subtitle">Від першого прототипу до production — ведемо проект на кожному кроці</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card" data-reveal>
+          <div class="service-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3>Web Development</h3>
+          <p>Корпоративні сайти, лендінги, SPA та PWA на React, Vue, Next.js або WordPress. Адаптив і PageSpeed — без компромісів.</p>
+          <a href="#contacts" class="service-link">Обговорити <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </article>
+        <article class="service-card" data-reveal>
+          <div class="service-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg>
+          </div>
+          <h3>Backend & API</h3>
+          <p>REST і GraphQL API, мікросервіси, черги задач, інтеграції з платіжними системами та CRM. Node.js, Python або .NET.</p>
+          <a href="#contacts" class="service-link">Обговорити <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </article>
+        <article class="service-card" data-reveal>
+          <div class="service-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3>Автоматизація</h3>
+          <p>Скорочуємо ручну роботу: парсери, боти, ETL-пайплайни, інтеграції між сервісами через API або Zapier/Make.</p>
+          <a href="#contacts" class="service-link">Обговорити <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </article>
+        <article class="service-card" data-reveal>
+          <div class="service-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Wireframes, дизайн у Figma, дизайн-система. Тестуємо прототипи до верстки — щоб не переробляти потім.</p>
+          <a href="#contacts" class="service-link">Обговорити <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </article>
+        <article class="service-card" data-reveal>
+          <div class="service-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3>Підтримка & DevOps</h3>
+          <p>Хостинг, CI/CD, моніторинг, планові оновлення. Беремо проект на обслуговування — з SLA і звітами.</p>
+          <a href="#contacts" class="service-link">Обговорити <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </article>
+        <article class="service-card" data-reveal>
+          <div class="service-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </div>
+          <h3>QA & Testing</h3>
+          <p>Ручне тестування, Playwright/Cypress для E2E, навантажувальні тести, code review. Знаходимо баги до клієнтів.</p>
+          <a href="#contacts" class="service-link">Обговорити <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How We Work -->
+  <section id="how-we-work" class="section">
+    <div class="container">
+      <div class="section-header section-header-center" data-reveal>
+        <span class="section-label">Процес</span>
+        <h2 class="section-title">Як ми працюємо</h2>
+        <p class="section-subtitle">Від першого повідомлення до здачі — кожен крок зрозумілий</p>
+      </div>
+      <div class="timeline" data-reveal>
+        <div class="timeline-line" aria-hidden="true"></div>
+        <div class="timeline-step">
+          <div class="timeline-dot"><span>01</span></div>
+          <div class="timeline-card">
+            <h3>Discovery</h3>
+            <p>Дзвінок або переписка — розбираємося в задачі, аудиторії та бізнес-меті. Формуємо ТЗ разом.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-dot"><span>02</span></div>
+          <div class="timeline-card">
+            <h3>Design</h3>
+            <p>Прототип у Figma, узгодження екранів. Верстку починаємо тільки після вашого OK.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-dot"><span>03</span></div>
+          <div class="timeline-card">
+            <h3>Development</h3>
+            <p>Ітерації по 1–2 тижні. Доступ до репо, щотижневі демо, зміни в процесі — норма.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-dot"><span>04</span></div>
+          <div class="timeline-card">
+            <h3>QA</h3>
+            <p>Тестуємо на реальних пристроях і браузерах. Баги фіксимо до здачі, не після.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-dot"><span>05</span></div>
+          <div class="timeline-card">
+            <h3>Запуск</h3>
+            <p>Деплой, налаштування хостингу, навчання — і місяць безкоштовної підтримки після здачі.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack -->
+  <section id="tech" class="section section-alt">
+    <div class="container">
+      <div class="section-header section-header-center" data-reveal>
+        <span class="section-label">Стек</span>
+        <h2 class="section-title">Технології</h2>
+        <p class="section-subtitle">Стандартний, перевірений стек — без екзотики, яку складно підтримувати</p>
+      </div>
+      <div class="tech-categories" data-reveal>
+        <div class="tech-category">
+          <h4 class="tech-category-title">Frontend</h4>
+          <div class="tech-items">
+            <div class="tech-item">
+              <i class="devicon-react-original colored" aria-hidden="true"></i>
+              <span>React</span>
+            </div>
+            <div class="tech-item">
+              <i class="devicon-vuejs-plain colored" aria-hidden="true"></i>
+              <span>Vue.js</span>
+            </div>
+            <div class="tech-item">
+              <i class="devicon-typescript-plain colored" aria-hidden="true"></i>
+              <span>TypeScript</span>
+            </div>
+            <div class="tech-item">
+              <i class="devicon-nextjs-plain" aria-hidden="true"></i>
+              <span>Next.js</span>
+            </div>
+          </div>
+        </div>
+        <div class="tech-category">
+          <h4 class="tech-category-title">Backend</h4>
+          <div class="tech-items">
+            <div class="tech-item">
+              <i class="devicon-nodejs-plain colored" aria-hidden="true"></i>
+              <span>Node.js</span>
+            </div>
+            <div class="tech-item">
+              <i class="devicon-python-plain colored" aria-hidden="true"></i>
+              <span>Python</span>
+            </div>
+            <div class="tech-item">
+              <i class="devicon-dotnetcore-plain colored" aria-hidden="true"></i>
+              <span>.NET</span>
+            </div>
+            <div class="tech-item">
+              <i class="devicon-postgresql-plain colored" aria-hidden="true"></i>
+              <span>PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+        <div class="tech-category">
+          <h4 class="tech-category-title">DevOps & Tools</h4>
+          <div class="tech-items">
+            <div class="tech-item">
+              <i class="devicon-docker-plain colored" aria-hidden="true"></i>
+              <span>Docker</span>
+            </div>
+            <div class="tech-item">
+              <i class="devicon-amazonwebservices-plain colored" aria-hidden="true"></i>
+              <span>AWS</span>
+            </div>
+            <div class="tech-item">
+              <i class="devicon-git-plain colored" aria-hidden="true"></i>
+              <span>Git</span>
+            </div>
+            <div class="tech-item">
+              <i class="devicon-figma-plain colored" aria-hidden="true"></i>
+              <span>Figma</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-text" data-reveal>
+          <span class="section-label">Хто ми</span>
+          <h2 class="section-title">Про StudiaKodu</h2>
+          <p class="about-lead">
+            Ми — невелика команда розробників, дизайнерів і QA-інженерів.
+            Беремо проекти від початку і здаємо робочий продукт, а не просто код.
+          </p>
+          <p class="about-desc">
+            Працюємо зі стартапами, малим і середнім бізнесом в Україні та за кордоном.
+            Нам важливо розуміти контекст задачі, а не просто виконувати тікети.
+            Якщо щось робитиметься не так — скажемо відразу.
+          </p>
+          <div class="about-values">
+            <div class="about-value">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+              <span>Показуємо прогрес щотижня, не раз на місяць</span>
+            </div>
+            <div class="about-value">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+              <span>Код, документація і репозиторій — повністю ваші</span>
+            </div>
+            <div class="about-value">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+              <span>Фіксована ціна або T&amp;M — погоджуємо перед стартом</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-facts" data-reveal>
+          <div class="fact-card">
+            <div class="fact-row">
+              <span class="fact-num" data-count="5">5</span><span class="fact-suffix">+</span>
+            </div>
+            <span class="fact-label">років у розробці</span>
+          </div>
+          <div class="fact-card">
+            <div class="fact-row">
+              <span class="fact-num" data-count="50">50</span><span class="fact-suffix">+</span>
+            </div>
+            <span class="fact-label">проєктів здано</span>
+          </div>
+          <div class="fact-card">
+            <div class="fact-row">
+              <span class="fact-num" data-count="12">12</span><span class="fact-suffix"></span>
+            </div>
+            <span class="fact-label">технологій у стеку</span>
+          </div>
+          <div class="fact-card">
+            <div class="fact-row">
+              <span class="fact-num" data-count="20">20</span><span class="fact-suffix">+</span>
+            </div>
+            <span class="fact-label">постійних клієнтів</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacts -->
+  <section id="contacts" class="section section-alt">
+    <div class="container">
+      <div class="contacts-layout">
+        <div class="contacts-info" data-reveal>
+          <span class="section-label">Зв'язок</span>
+          <h2 class="section-title">Розкажіть<br>про свій проект</h2>
+          <p class="contacts-desc">
+            Заповніть форму або напишіть напряму — відповідаємо в той же робочий день.
+            Перша консультація безкоштовна.
+          </p>
+          <div class="contacts-channels">
+            <a href="mailto:hello@studiocode.com.ua" class="contacts-channel">
+              <span class="contacts-channel-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+              </span>
+              <div>
+                <span class="contacts-channel-label">Email</span>
+                <span class="contacts-channel-value">hello@studiocode.com.ua</span>
+              </div>
+            </a>
+            <a href="https://t.me/studiakodu" class="contacts-channel" target="_blank" rel="noopener">
+              <span class="contacts-channel-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.244-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+              </span>
+              <div>
+                <span class="contacts-channel-label">Telegram</span>
+                <span class="contacts-channel-value">@studiakodu</span>
+              </div>
+            </a>
+          </div>
+          <div class="contacts-trust">
+            <div class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+              <span>Безкоштовна оцінка — ще до підписання договору</span>
+            </div>
+            <div class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+              <span>Відповідаємо в той самий робочий день</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" action="contact.php" method="POST" id="contactForm" data-reveal novalidate>
+          <input type="hidden" name="_subject" value="Нова заявка з studiocode.com.ua">
+          <div class="form-group">
+            <label for="name">Ваше ім'я</label>
+            <input type="text" id="name" name="name" placeholder="Наприклад: Олексій" required autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label for="email">Email для зворотного зв'язку</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email">
+          </div>
+          <div class="form-group">
+            <label for="message">Коротко про проект</label>
+            <textarea id="message" name="message" placeholder="Що потрібно зробити, які є терміни або бюджет — будь-яка деталь допомагає." rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-lg">
+            <span class="btn-text">Надіслати заявку</span>
+            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+          <p class="form-note">Надсилаючи форму, ви погоджуєтеся на обробку персональних даних</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">
+              <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+                <rect width="32" height="32" rx="6" fill="url(#logo-grad-f)"/>
+                <path d="M9 10l5 6-5 6M23 10l-5 6 5 6M19 8l-6 16" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <defs><linearGradient id="logo-grad-f" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+              </svg>
+            </span>
+            Studia<span class="logo-accent">Kodu</span>
+          </a>
+          <p class="footer-tagline">Веб, backend, автоматизація — від MVP до production.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h5>Навігація</h5>
+            <a href="#services">Послуги</a>
+            <a href="#how-we-work">Процес роботи</a>
+            <a href="#tech">Технології</a>
+            <a href="#about">Про нас</a>
+          </div>
+          <div class="footer-col">
+            <h5>Послуги</h5>
+            <a href="#services">Web Development</a>
+            <a href="#services">Backend & API</a>
+            <a href="#services">Автоматизація</a>
+            <a href="#services">UI/UX Design</a>
+            <a href="#services">QA & Testing</a>
+          </div>
+          <div class="footer-col">
+            <h5>Зв'язок</h5>
+            <a href="mailto:hello@studiocode.com.ua">hello@studiocode.com.ua</a>
+            <a href="https://t.me/studiakodu" target="_blank" rel="noopener">Telegram: @studiakodu</a>
+            <a href="#contacts">Форма заявки</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="copy-year">2025</span> StudiaKodu. Всі права захищені.</p>
+        <p class="footer-location">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Україна
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
